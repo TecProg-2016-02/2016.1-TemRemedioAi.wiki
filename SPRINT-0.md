@@ -2,6 +2,27 @@
 
 ### HISTORIAS
 
+<table>
+    <tr>
+     <td> <b>Numero da historia</b> </td>  <td> <b>Historia<b> </td> <td> <b>Pontuação Planejada<b> </td> <td> <b>Pontuação Realizada<b> </td>
+    </tr>
+
+    <tr>
+       <td> 1 </td> <td> Refatoração </td> <td> 13 </td> <td> 13 </td>
+    </tr>
+
+    <tr>
+       <td> 2 </td> <td> Estilo e Design </td> <td> 5 </td> <td> 5 </td>
+    </tr>
+   <tr>
+       <td> 3 </td> <td> Login e Local </td> <td> 21 </td> <td> 15 </td>
+    </tr>
+    <tr>
+       <td> 4 </td> <td> Política de Branch </td> <td> 1 </td> <td> 1 </td>
+    </tr>
+
+</table>
+
 ### EVM
 
 ### BURNDOWN

@@ -25,6 +25,8 @@
 
 ### EVM
 
+![EVM](http://i.imgur.com/awg15dH.png)
+
 ### BURNDOWN
 
 ### VELOCITY

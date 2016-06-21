@@ -31,4 +31,14 @@
 
 ### VELOCITY
 
+<table>
+   <tr>
+     <td> <b> Velocity </b> </td>
+   </tr>
+
+   <tr>
+     <td> 34 </td>
+   </tr>
+</table> 
+
 ### METRICAS

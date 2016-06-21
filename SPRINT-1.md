@@ -30,4 +30,17 @@
 
 ### VELOCITY
 
+<table>
+   <tr>
+     <td> <b> Velocity </b> </td>
+   </tr>
+
+   <tr>
+     <td> 25 </td>
+   </tr>
+</table> 
+
+
+![Sprint 0 e Sprint 1](http://i64.tinypic.com/2ngc6f4.png =200x160)
+
 ### METRICAS

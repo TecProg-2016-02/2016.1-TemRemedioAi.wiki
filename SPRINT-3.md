@@ -9,3 +9,4 @@
 ### VELOCITY
 
 ### METRICAS
+![Metrica](http://i66.tinypic.com/25q846q.png)

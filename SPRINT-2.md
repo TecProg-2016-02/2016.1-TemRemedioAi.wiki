@@ -48,3 +48,5 @@
 ![Sprint 0 e Sprint 1](http://i66.tinypic.com/6jhv68.png =200x160)
 
 ### METRICAS
+
+![Metrica](http://i66.tinypic.com/25q846q.png)

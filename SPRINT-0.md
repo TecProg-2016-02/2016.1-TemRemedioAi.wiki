@@ -42,3 +42,5 @@
 </table> 
 
 ### METRICAS
+
+![Metrica](http://i66.tinypic.com/oj15hj.png)

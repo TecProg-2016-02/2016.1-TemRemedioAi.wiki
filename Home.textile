@@ -78,4 +78,3 @@ h1. Release 2
 "SPRINT 2":https://github.com/fga-gpp-mds/2016.1-TemRemedioAi/wiki/SPRINT-2
 "SPRINT 3":https://github.com/fga-gpp-mds/2016.1-TemRemedioAi/wiki/SPRINT-3
 "SPRINT 4":https://github.com/fga-gpp-mds/2016.1-TemRemedioAi/wiki/SPRINT-4
-"SPRINT 5":https://github.com/fga-gpp-mds/2016.1-TemRemedioAi/wiki/SPRINT-5  

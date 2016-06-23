@@ -32,5 +32,7 @@
 
 ### VELOCITY
 
+![Metrica](http://i.imgur.com/s64me9t.png)
+
 ### METRICAS
 ![Metrica](http://i68.tinypic.com/11iptfb.png)

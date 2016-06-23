@@ -8,17 +8,16 @@
     </tr>
 
     <tr>
-       <td> 5 </td> <td> Teste Model </td> <td> 8 </td> <td> 8 </td>
+       <td> 5 </td> <td> Gerar Grafico  </td> <td> 5</td> <td> 4 </td>
     </tr>
-
     <tr>
-       <td> 6 </td> <td> Teste Controller 1 </td> <td> 13 </td> <td> 3 </td>
+       <td> 6 </td> <td> Teste Controller 1 </td> <td> 10 </td> <td> 10 </td>
     </tr>
    <tr>
-       <td> 7 </td> <td> Teste Controller 2 </td> <td> 13 </td> <td> 3 </td>
+       <td> 7 </td> <td> Teste Controller 2 </td> <td> 10 </td> <td> 8 </td>
     </tr>
     <tr>
-       <td> 8 </td> <td> Login Local </td> <td> 6 </td> <td> 2 </td>
+       <td> 10 </td> <td> Informar </td> <td> 8 </td> <td> 8 </td>
     </tr>
 
 </table>
@@ -27,7 +26,7 @@
 
 ### BURNDOWN
 
-![Burndown](http://i.imgur.com/EgEOdn1.png)!
+![Burndown](http://i.imgur.com/BfngFQJ.png)!
 
 ### VELOCITY
 

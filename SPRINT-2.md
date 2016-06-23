@@ -32,6 +32,8 @@
 
 ### BURNDOWN
 
+![Burndown](http://i.imgur.com/eY77SiO.png)!
+
 ### VELOCITY
 
 <table>

@@ -23,6 +23,8 @@
 
 ### BURNDOWN
 
+![BURNDOWN](http://i.imgur.com/6IQV88D.png)!
+
 ### VELOCITY
 
 ### METRICAS

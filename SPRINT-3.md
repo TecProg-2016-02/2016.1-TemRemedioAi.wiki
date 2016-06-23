@@ -8,7 +8,7 @@
     </tr>
 
     <tr>
-       <td> 5 </td> <td> Gerar Grafico  </td> <td> 5</td> <td> 4 </td>
+       <td> 16 </td> <td> Gerar Grafico  </td> <td> 5</td> <td> 4 </td>
     </tr>
     <tr>
        <td> 6 </td> <td> Teste Controller 1 </td> <td> 10 </td> <td> 10 </td>

@@ -28,6 +28,8 @@
 ![EVM](http://i.imgur.com/lU9zbmN.png)
 ### BURNDOWN
 
+![Burndown](http://i.imgur.com/OuVN5cK.png)!
+
 ### VELOCITY
 
 <table>

@@ -24,6 +24,8 @@
 
 ### EVM
 
+![EVM](http://i.imgur.com/EKI34qQ.png)!
+
 ### BURNDOWN
 
 ![Burndown](http://i.imgur.com/BfngFQJ.png)!

@@ -27,6 +27,8 @@
 
 ### BURNDOWN
 
+![Burndown](http://i.imgur.com/EgEOdn1.png)!
+
 ### VELOCITY
 
 ### METRICAS

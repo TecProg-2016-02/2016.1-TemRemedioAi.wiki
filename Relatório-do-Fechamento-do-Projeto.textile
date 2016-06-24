@@ -33,11 +33,12 @@ h3(. 2.3 Custo
 
 p(. 
 
+!http://i.imgur.com/Cc9t3BZ.png!
 -----
 
 h3(. 2.4 Burndown da Release
 
-p(. 
+!http://i.imgur.com/NbaXdnQ.png!
 
 -----
 
@@ -49,31 +50,23 @@ p(.
 
 h2. 3. Quadro
 
-p(. 
-
------
-
 h3(. 3.1 Conhecimento
-
-p(. 
-
------
 
 h4(. 3.1.1 Conhecimento Inicial
 
-p(. 
+!http://i.imgur.com/MKhXRq9.png!
 
 -----
 
 h4(. 3.1.2 Conhecimento Final
 
-p(. 
+!http://i.imgur.com/K4QGmLq.png!
 
 -----
 
 h3(. 3.2 Pareamento
 
-p(. 
+!http://i.imgur.com/K0mZ5cQ.png!
 
 -----
 

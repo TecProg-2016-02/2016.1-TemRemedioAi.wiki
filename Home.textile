@@ -83,3 +83,4 @@ h3. Sprints
 h3. Documentos de final de Release
 * "Post Mortem":https://github.com/fga-gpp-mds/2016.1-TemRemedioAi/wiki/Post-Mortem
 * "Relatório de Fechamento do Projeto":https://github.com/fga-gpp-mds/2016.1-TemRemedioAi/wiki/Relat%C3%B3rio-do-Fechamento-do-Projeto
+* "Apresentação da Release II":https://drive.google.com/file/d/0BwEQnlvw7DK6NGpndmFEcjBweUE/view?usp=sharing

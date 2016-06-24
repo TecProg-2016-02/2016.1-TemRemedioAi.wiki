@@ -30,8 +30,7 @@ Gabriel Clímaco|
 |1.1.1|11/05/2016|Atualização do diagrama de classe e pacote|Guilherme Baldissera|
 |1.1.2|21/06/2016|Atualização do diagrama de classe e pacote|Cecília Dib
 Guilherme Baldissera
-Levi Moraes
-Maria Carolina Ferreira|
+Levi Moraes|
 
 -----
 

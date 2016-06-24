@@ -28,7 +28,7 @@ Maria Carolina Ferreira|
 |1.1.0|11/05/2016|Ajustes de concordâncias e de escritas|Maria Carolina Ferreira
 Gabriel Clímaco|
 |1.1.1|11/05/2016|Atualização do diagrama de classe e pacote|Guilherme Baldissera|
-|1.1.2|23/06/2016|Atualização do diagrama de classe e pacote|Cecília Dib
+|1.1.2|21/06/2016|Atualização do diagrama de classe e pacote|Cecília Dib
 Guilherme Baldissera
 Levi Moraes
 Maria Carolina Ferreira|

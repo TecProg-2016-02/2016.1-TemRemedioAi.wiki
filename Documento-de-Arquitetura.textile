@@ -34,17 +34,17 @@ Levi Moraes|
 
 -----
 
-h2. 1.Introdução
+h2. 1. Introdução
 
-h3(. 1.1.Finalidade
+h3(. 1.1. Finalidade
 
 p(. Neste documento serão detalhadas as principais visões de arquitetura para desenvolver o aplicativo Tem Remédio Ai?. A arquitetura é mostrada através de um conjunto padrão de ideias que servem para explicar as principais partes técnicas do projeto, no caso em questão, será um padrão Orientado a Objeto. O propósito do documento é em cada tópico explicar e formalizar as decisões tomadas com base nos requisitos para a criação do sistema.
 
-h3(. 1.2.Escopo
+h3(. 1.2. Escopo
 
 p(. Este documento de arquitetura de Software se destina ao aplicativo TemRemédioAí, influenciando uma melhora na qualidade do desenvolvimento na programação.
 
-h3(. 1.3.Definições, Acrônimos e Abreviações
+h3(. 1.3. Definições, Acrônimos e Abreviações
 
 * TRA - Tem Remédio Ai?;
 * UBS - Unidade Básica de Saúde ;
@@ -52,19 +52,19 @@ h3(. 1.3.Definições, Acrônimos e Abreviações
 * MVC - Model-View-Controller;
 * DAO - Data Access Object.
 
-h3(. 1.4.Referências
+h3(. 1.4. Referências
 
 p(. WTHREEX. Template padrão para o Documento de Arquitetura dos projetos em RUP. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_sadoc.htm >. Acesso em 09 abr. 2016.
 
 -----
 
-h2. 2.Representação da Arquitetura
+h2. 2. Representação da Arquitetura
 
 p(. Neste projeto será utilizada a Linguagem Unificada de Modelagem (UML) para apresentar de forma padronizada a visão de casos de uso, visão de processos, de implantação e de implementação.
 
 -----
 
-h2. 3.Metas e Restrições de Arquitetura
+h2. 3. Metas e Restrições de Arquitetura
 
 p(. Este projeto apresenta as seguintes restrições com relação à arquitetura:
 
@@ -76,39 +76,39 @@ p(. Este projeto apresenta as seguintes restrições com relação à arquitetur
 
 -----
 
-h2. 4.Visão de Casos de Uso
+h2. 4. Visão de Casos de Uso
 
 p(. A seguir, a listagem dos casos de uso deste sistema e suas respectivas descrições.
 
-h3(. 4.1.Consultar disponibilidade de medicamentos.
+h3(. 4.1. Consultar disponibilidade de medicamentos.
 
 p(. Este Caso de Uso ocorre quando o usuário insere algum dado na barra de pesquisa e busca por tal medicamento. A seguir é listada as UBS que possuem tal medicamento.
 
-h3(. 4.2.Informar disponibilidade de medicamentos.
+h3(. 4.2. Informar disponibilidade de medicamentos.
 
 p(. Este Caso de Uso ocorre quando o usuário acessa o ícone referente a “Informar medicamento”. Onde pode pesquisar UBS’s e informar se conseguiu ou não o medicamento desejado e data que o obteve.O ato de informar também pode ser efeito enquanto o usuário está consultando o medicamento.
 
 p(. Apenas quem é cadastrado e está logado pode utilizar dessa função.
 
-h3(. 4.3.Cadastrar novo usuário.
+h3(. 4.3. Cadastrar novo usuário.
 
 p(. Este Caso de Uso ocorre quando o usuário seleciona na barra lateral da aplicação a opção “Cadastrar”. Essa função permite que o usuário se cadastre no sistema, para que assim possa fazer uso da função “Informar medicamento” por exemplo.
 
-h3(. 4.4.Efetuar o login no sistema.
+h3(. 4.4. Efetuar o login no sistema.
 
 p(. Este Caso de Uso acontece quando o usuário seleciona no menu de opções da aplicação a opção “Entrar”. Essa função permite que o usuário acesse o sistema para poder informar sobre aquisição ou não de medicamentos.
 
 p(. Apenas quem é cadastrado pode utilizar dessa função.
 
-h3(. 4.5.Visualizar informações sobre UBS.
+h3(. 4.5. Visualizar informações sobre UBS.
 
 p(. Este Caso de Uso ocorre quando o usuário seleciona uma UBS, seja diretamente pela lista de UBS's ou após ter selecionado algum remédio.
 
-h3(. 4.6.Gerar trajetória para a UBS.
+h3(. 4.6. Gerar trajetória para a UBS.
 
 p(. Este Caso de Uso ocorre quando o usuário já efetuou a opção de visualizar informações de uma determinada UBS e deseja ver o caminho até a mesma.
 
-h3(. #4.7.Visualizar ranking das UBS’s.
+h3(. #4.7. Visualizar ranking das UBS’s.
 
 p(. #Este Caso de Uso ocorre quando o usuário seleciona na barra lateral a aplicação a opção “Visualizar ranking”.
 
@@ -117,7 +117,7 @@ p(. #Este Caso de Uso ocorre quando o usuário seleciona na barra lateral a apli
 
 -----
 
-h2. 5.Visão Lógica
+h2. 5. Visão Lógica
 
 p(. A Visão Lógica ilustra as principais realizações de caso de uso,  subsistemas, pacotes e classes que possuem um comportamento significativo quando se trata da arquitetura da aplicação. Essa visão se concentra nas funcionalidades que o sistema apresenta para o usuário final. 
 
@@ -135,7 +135,7 @@ p(. A estrutura definida foi o MVC modificado, possuindo os seguintes pacotes:
 
 -----
 
-h2. 6.Visão de Processos
+h2. 6. Visão de Processos
 
 !http://lappis.unb.br/redmine/attachments/download/3846/Diagrama_de_Atividade.png!
 
@@ -143,7 +143,7 @@ p(. Essa visão procura mostrar como funciona o processo de organização das a�
 
 -----
 
-h2. 7.Visão de Implantação
+h2. 7. Visão de Implantação
 
 p(. A implantação do sistema foi representado no diagrama a seguir.
 
@@ -151,7 +151,7 @@ p(. A implantação do sistema foi representado no diagrama a seguir.
 
 -----
 
-h2. 8.Visão de Implementação
+h2. 8. Visão de Implementação
 
 p(. O padrão arquitetural escolhido para o projeto foi o MVC, que permite a separação da aplicação em três camadas: Model, View e Controller. Porém com algumas modificações como a inclusão do Parser Server.
 
@@ -166,12 +166,12 @@ p(. Para entender o funcionamento do padrão arquitetural, é necessário entend
 
 -----
 
-h2. 9.Tamanho e Desempenho
+h2. 9. Tamanho e Desempenho
 
 p(. Pelo fato de a aplicação ser disponibilizada na Play Store do Google, espera-se que a aplicação atinja uma grande quantidade de usuários. Desta forma, o objetivo da mesma é permitir que o máximo de usuários consiga utilizá-la. Contudo, o desempenho e o tamanho ficarão condicionados à qualidade do sinal de internet dos usuários e da capacidade do servidor onde o banco de dados do TemRemedioAi estará armazenado. 
 
 -----
 
-h2. 10.Qualidade
+h2. 10. Qualidade
 
 p(. O qualidade do sistema “TemRemedioAi” será acompanhada através da análise de quatro métricas: número de defeitos, defeitos por linha, cobertura de código e o débito técnico. Espera-se o sistema tenha menos de 10 defeitos, menos de 0,1 defeitos por linha, cobertura de testes com pelo menos 90% das funcionalidades e métodos testados e menos de cinco dias de débito técnico durante o seu período de implementação para que o mesmo atinja uma ótima qualidade.

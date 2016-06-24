@@ -29,6 +29,10 @@
 
 ### BURNDOWN
 
+```json
+Devido a problemas de Tracking não foi possível fazer o Burndown da Sprint 0
+```
+
 
 ### VELOCITY
 

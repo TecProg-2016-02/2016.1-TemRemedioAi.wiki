@@ -1,6 +1,5 @@
-h1. Documento de Arquitetura
 
-p. _Versão_ _1.0.1_ 
+p. _Versão_ _1.1.2_ 
 
 ----- 
 

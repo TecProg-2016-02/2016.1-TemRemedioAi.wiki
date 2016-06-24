@@ -1,6 +1,7 @@
 ![logo](http://i.imgur.com/wKHbQmY.png)
 
 #[Home](https://github.com/fga-gpp-mds/2016.1-TemRemedioAi/wiki)
+* [Link Oficial da Aplicação](http://temremedioai.atillagallio.com)
 
 # Sprints
 * [Sprint 0](https://github.com/fga-gpp-mds/2016.1-TemRemedioAi/wiki/SPRINT-0)

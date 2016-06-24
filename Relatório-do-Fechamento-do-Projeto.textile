@@ -44,7 +44,7 @@ h3(. 2.4 Burndown da Release
 
 h3(. 2.5 Velocity
 
-p(. 
+!http://i.imgur.com/WrVXR7K.png!
 
 -----
 

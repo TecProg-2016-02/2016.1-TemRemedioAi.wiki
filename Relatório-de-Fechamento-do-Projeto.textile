@@ -1,0 +1,31 @@
+h2. 1. Resumo da Segunda Release
+
+h2. 2. Resultado da Segunda Release
+
+h3(. 2.1. Escopo
+
+h3(. 2.2. Tempo
+
+h3(. 2.3. Custo
+
+h3(. 2.4. Burdown da Release
+
+h3(. 2.5. Velocity
+
+h2. 3. Quadro
+
+h3(. 3.1. Conhecimento
+
+h3(. 3.1.1. Conhecimento Inicial
+
+h3(. 3.1.2. Conhecimento Final 
+
+h3(. 3.1.3. Descrição
+
+h3(. 3.2. Pareamento
+
+h2. 4. Qualidade
+
+h3(. 4.1. Cobertura
+
+h2. 5. Conclusão

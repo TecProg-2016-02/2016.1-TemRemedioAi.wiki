@@ -1,0 +1,66 @@
+h2. 1. Resumo da Release II
+
+A Release II teve início no dia 23/05/16 e teve fim no dia 23/06/16, contendo 5 sprints. Sendo a última de apenas meia semana.
+
+-----
+
+h2. 2. Resultado da Release II
+
+h3(. 2.1 Escopo
+
+O projeto se manteve fiel ao escopo inicial.
+
+-----
+
+h3(. 2.2 Tempo
+
+O projeto, como citado inicialmente, foi dividido em 5 sprints, com início no dia 23/05/16 e fim 23/06/16. Começando nas segundas-feiras e terminando aos domingos. Sendo que a 5ª sprint teve duração de apenas 4 dias. Segue abaixo a tabela das sprints referente às suas respectivas datas:
+
+|_.Sprint|_.Data início|_.Data fim|
+|0 |23/05/2016 |29/05/2016|
+|1 |30/05/2016 |05/06/2016|
+|2 |06/06/2016 |12/06/2016|
+|3 |13/06/2016 |19/06/2016|
+|4 |20/06/2016 |23/06/2016|
+
+-----
+
+h3(. 2.3 Custo
+
+-----
+
+h3(. 2.4 Burndown da Release
+
+-----
+
+h3(. 2.5 Velocity
+
+-----
+
+h2. 3. Quadro
+
+-----
+
+h3(. 3.1 Conhecimento
+
+-----
+
+h4(. 3.1.1 Conhecimento Inicial
+
+-----
+
+h4(. 3.1.2 Conhecimento Final
+
+-----
+
+h3(. 3.2 Pareamento
+
+-----
+
+h2. 4. Qualidade
+
+-----
+
+h2. 5. Considerações Finais
+
+-----

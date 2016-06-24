@@ -2,6 +2,7 @@
 
 #[Home](https://github.com/fga-gpp-mds/2016.1-TemRemedioAi/wiki)
 * [Link Oficial da Aplicação](http://temremedioai.atillagallio.com)
+* [Google Play da Aplicação](https://play.google.com/store/apps/details?id=com.tra.gppmds.temremdioa)
 
 # Sprints
 * [Sprint 0](https://github.com/fga-gpp-mds/2016.1-TemRemedioAi/wiki/SPRINT-0)

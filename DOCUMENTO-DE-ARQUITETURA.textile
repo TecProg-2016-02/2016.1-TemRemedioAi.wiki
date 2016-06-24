@@ -1,0 +1,179 @@
+h1. Documento de Arquitetura
+
+p. _Versão_ _1.0.1_ 
+
+----- 
+
+p. (Histórico de Revisões)
+
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0.0 |09/04/2016 |Introdução (Finalidade e Escopo)|Elmar Caixeta Filho
+Gabriel Clímaco
+Guilherme Baldissera|
+|1.0.1 |11/04/2016 |Introdução
+Representação da Arquitetura
+Metas e Restrições de Arquitetura
+Visão de Casos de Uso
+Visão Lógica
+Visão de Processos
+Visão de Implantação
+Visão de Implementação
+Tamanho e Desempenho
+Qualidade|Cecília Dib
+Elmar Caixeta
+Gabriel Clímaco
+Guilherme Baldissera
+João Pedro Pereira
+Maria Carolina Ferreira|
+|1.1.0|11/05/2016|Ajustes de concordâncias e de escritas|Maria Carolina Ferreira
+Gabriel Clímaco|
+|1.1.1|11/05/2016|Atualização do diagrama de classe e pacote|Guilherme Baldissera|
+|1.1.2|23/06/2016|Atualização do diagrama de classe e pacote|Cecília Dib
+Guilherme Baldissera
+Levi Moraes
+Maria Carolina Ferreira|
+
+-----
+
+h2. 1.Introdução
+
+h3(. 1.1.Finalidade
+
+p(. Neste documento serão detalhadas as principais visões de arquitetura para desenvolver o aplicativo Tem Remédio Ai?. A arquitetura é mostrada através de um conjunto padrão de ideias que servem para explicar as principais partes técnicas do projeto, no caso em questão, será um padrão Orientado a Objeto. O propósito do documento é em cada tópico explicar e formalizar as decisões tomadas com base nos requisitos para a criação do sistema.
+
+h3(. 1.2.Escopo
+
+p(. Este documento de arquitetura de Software se destina ao aplicativo TemRemédioAí, influenciando uma melhora na qualidade do desenvolvimento na programação.
+
+h3(. 1.3.Definições, Acrônimos e Abreviações
+
+* TRA - Tem Remédio Ai?;
+* UBS - Unidade Básica de Saúde ;
+* UML - Linguagem Unificada de Modelagem;
+* MVC - Model-View-Controller;
+* DAO - Data Access Object.
+
+h3(. 1.4.Referências
+
+p(. WTHREEX. Template padrão para o Documento de Arquitetura dos projetos em RUP. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_sadoc.htm >. Acesso em 09 abr. 2016.
+
+-----
+
+h2. 2.Representação da Arquitetura
+
+p(. Neste projeto será utilizada a Linguagem Unificada de Modelagem (UML) para apresentar de forma padronizada a visão de casos de uso, visão de processos, de implantação e de implementação.
+
+-----
+
+h2. 3.Metas e Restrições de Arquitetura
+
+p(. Este projeto apresenta as seguintes restrições com relação à arquitetura:
+
+* A arquitetura utilizada será a MVC, um padrão arquitetural de software que separa a aplicação em três componentes principais: Model-View-Controller;
+* A aplicação será desenvolvida na linguagem de programação java JDK 8;
+* O aplicativo estará disponível apenas para dispositivos com versões do Android 4.4 (KitKat) ou superiores;
+* O banco de dados utilizado será o MongoDB;
+* O aplicativo só poderá ser usado uma vez que o usuário estiver conectado à internet.
+
+-----
+
+h2. 4.Visão de Casos de Uso
+
+p(. A seguir, a listagem dos casos de uso deste sistema e suas respectivas descrições.
+
+h3(. 4.1.Consultar disponibilidade de medicamentos.
+
+p(. Este Caso de Uso ocorre quando o usuário insere algum dado na barra de pesquisa e busca por tal medicamento. A seguir é listada as UBS que possuem tal medicamento.
+
+h3(. 4.2.Informar disponibilidade de medicamentos.
+
+p(. Este Caso de Uso ocorre quando o usuário acessa o ícone referente a “Informar medicamento”. Onde pode pesquisar UBS’s e informar se conseguiu ou não o medicamento desejado e data que o obteve.O ato de informar também pode ser efeito enquanto o usuário está consultando o medicamento.
+
+p(. Apenas quem é cadastrado e está logado pode utilizar dessa função.
+
+h3(. 4.3.Cadastrar novo usuário.
+
+p(. Este Caso de Uso ocorre quando o usuário seleciona na barra lateral da aplicação a opção “Cadastrar”. Essa função permite que o usuário se cadastre no sistema, para que assim possa fazer uso da função “Informar medicamento” por exemplo.
+
+h3(. 4.4.Efetuar o login no sistema.
+
+p(. Este Caso de Uso acontece quando o usuário seleciona no menu de opções da aplicação a opção “Entrar”. Essa função permite que o usuário acesse o sistema para poder informar sobre aquisição ou não de medicamentos.
+
+p(. Apenas quem é cadastrado pode utilizar dessa função.
+
+h3(. 4.5.Visualizar informações sobre UBS.
+
+p(. Este Caso de Uso ocorre quando o usuário seleciona uma UBS, seja diretamente pela lista de UBS's ou após ter selecionado algum remédio.
+
+h3(. 4.6.Gerar trajetória para a UBS.
+
+p(. Este Caso de Uso ocorre quando o usuário já efetuou a opção de visualizar informações de uma determinada UBS e deseja ver o caminho até a mesma.
+
+h3(. #4.7.Visualizar ranking das UBS’s.
+
+p(. #Este Caso de Uso ocorre quando o usuário seleciona na barra lateral a aplicação a opção “Visualizar ranking”.
+
+
+!http://lappis.unb.br/redmine/attachments/download/3853/Caso_de_Uso_do_usuario.png!
+
+-----
+
+h2. 5.Visão Lógica
+
+p(. A Visão Lógica ilustra as principais realizações de caso de uso,  subsistemas, pacotes e classes que possuem um comportamento significativo quando se trata da arquitetura da aplicação. Essa visão se concentra nas funcionalidades que o sistema apresenta para o usuário final. 
+
+p(. A estrutura definida foi o MVC modificado, possuindo os seguintes pacotes:
+
+* Model.
+* Controller.
+* View.
+
+!http://lappis.unb.br/redmine/attachments/download/4136/pacotes.png!
+
+
+
+!http://lappis.unb.br/redmine/attachments/download/4252/Diagrama_de_Classe_.png!
+
+-----
+
+h2. 6.Visão de Processos
+
+!http://lappis.unb.br/redmine/attachments/download/3846/Diagrama_de_Atividade.png!
+
+p(. Essa visão procura mostrar como funciona o processo de organização das ações do sistema, ou seja, por meio do fluxo apresentado é possível perceber qual será a reação de cada ação do usuário, o que será mostrado em cada página do aplicativo. 
+
+-----
+
+h2. 7.Visão de Implantação
+
+p(. A implantação do sistema foi representado no diagrama a seguir.
+
+!http://lappis.unb.br/redmine/attachments/download/4014/implantacao.jpg!
+
+-----
+
+h2. 8.Visão de Implementação
+
+p(. O padrão arquitetural escolhido para o projeto foi o MVC, que permite a separação da aplicação em três camadas: Model, View e Controller. Porém com algumas modificações como a inclusão do Parser Server.
+
+p(. Para entender o funcionamento do padrão arquitetural, é necessário entender cada camada e sua função no modelo:
+
+* A camada Controller é literalmente o controlador. Essa camada recebe e interpreta as informações inseridas pelo usuário, e as envia para a Model e/ou a View;
+* A Model é uma das principais camadas, pois ela gerencia os dados e responde a instruções para mudanças de estado. Ou seja, ela modela o problema a ser solucionado;
+* A View gerencia a parte visual da aplicação. Ela geralmente não sabe o que se passa, apenas recebe instruções de controle e modelo e as exibe;
+* O Parser Server permite a comunicação entre os dados alterados na Model,e enviados pela Controller, e a base de dados.
+
+!http://lappis.unb.br/redmine/attachments/download/4087/MVC.PNG!
+
+-----
+
+h2. 9.Tamanho e Desempenho
+
+p(. Pelo fato de a aplicação ser disponibilizada na Play Store do Google, espera-se que a aplicação atinja uma grande quantidade de usuários. Desta forma, o objetivo da mesma é permitir que o máximo de usuários consiga utilizá-la. Contudo, o desempenho e o tamanho ficarão condicionados à qualidade do sinal de internet dos usuários e da capacidade do servidor onde o banco de dados do TemRemedioAi estará armazenado. 
+
+-----
+
+h2. 10.Qualidade
+
+p(. O qualidade do sistema “TemRemedioAi” será acompanhada através da análise de quatro métricas: número de defeitos, defeitos por linha, cobertura de código e o débito técnico. Espera-se o sistema tenha menos de 10 defeitos, menos de 0,1 defeitos por linha, cobertura de testes com pelo menos 90% das funcionalidades e métodos testados e menos de cinco dias de débito técnico durante o seu período de implementação para que o mesmo atinja uma ótima qualidade.

@@ -72,12 +72,12 @@ h3(. 3.2 Pareamento
 
 h2. 4. Qualidade
 
-p(. 
+!https://camo.githubusercontent.com/8867442b7dc87bd3f95e04c60ff7b785cc380764/687474703a2f2f692e696d6775722e636f6d2f4a42686945424f2e706e67!
 
 -----
 
 h2. 5. Considerações Finais
 
-p(.
+p(. Ao final da entrega do projeto, concluiu-se que, apesar das diversidades enfrentadas ao longo de seu desenvolvimento, o mesmo foi finalizado com um bom desempenho. Houve uma grande interação e empenho por parte dos integrantes, o que contribuiu para o amadurecimento da equipe, tanto no uso das ferramentas, nas metodologias e trabalho em equipe. Mesmo com esse crescimento, o grupo teve várias dificuldades em todos os processos referentes ao desenvolvimento. 
 
 -----

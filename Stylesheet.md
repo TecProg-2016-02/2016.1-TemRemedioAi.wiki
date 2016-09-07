@@ -8,6 +8,6 @@
 <a name="summary6"></a>
 <a name="summary7"></a>
 
-This document is a set of code conventions to be used at EuVou project.
+This document is a set of code conventions to be used at Tem Remédio Aí project.
 
 ### SUMMARY

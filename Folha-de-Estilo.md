@@ -8,7 +8,8 @@
 <a name="summary6"></a>
 <a name="summary7"></a>
 
-## DEFAULT STYLE PROGRAMMING
+Este documento é um conjunto de convenções de código para ser usado no projeto Tem Rémedio Aí.
+
 ### SUMÁRIO
 1. [Convenções de nomenclatura](#head1)<br />
 2. [Indentação](#head2)<br />

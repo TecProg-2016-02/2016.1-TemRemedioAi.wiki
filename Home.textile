@@ -1,1 +1,1 @@
-#Tem Remédio Aí - Folha de estilo
+.

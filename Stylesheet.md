@@ -1,4 +1,4 @@
-#Tem Remédio Aí - Folha de estilo
+#Tem Remédio Aí - Stylesheet
 
 <a name="summary1"></a>
 <a name="summary2"></a>
@@ -44,18 +44,18 @@ This document is a set of code conventions to be used in the Tem Remédio Aí pr
 7.2 [White Spaces](#head30)<br />
 
 <a name="head1"></a>
-### 1. CONVENÇÕES DE NOMENCLATURA:
+### 1. NAMING CONVENTIONS:
 ###### [Summary](#summary1)
-<p>Convenções de nomenclatura tornam os programas mais compreensíveis, tornando-os mais fáceis de ler. Eles também podem dar informação sobre a função de identificador, por exemplo, quando quer se tratar de uma constante, pacote, ou classe que podem ser úteis para a compreensão do código.</p>
+<p>Naming conventions make programs more comprehensible, making them easier to read. They may also give information about the identifying function, for example, when dealing with a constant, package ot class that may be useful for the code's comprehension.</p>
 
-DENTIFICAÇÃO DE TIPO | REGRAS DE NOMENCLATURA | EXEMPLOS
+TYPE IDENTIFICATION | NAMING RULES | EXAMPLES
 :--------------------: | :----------------------: | :--------:
-Packages             | O prefixo do nome de um pacote único é sempre escrito em letras ASCII todas minúsculas e deve ser um dos nomes de domínio de nível superior, atualmente com, edu, gov, mil, net, org, ou um dos Inglês códigos de duas letras identificar os países, conforme especificado na norma ISO 3166 de 1981. | package com.gppmds.tra.temremdioa.controller; <br /> package com.gppmds.tra.temremdioa.model;
-Classes              | Os nomes de classe devem ser substantivos, em CamelCase com a primeira letra maiúscula. Tente manter seus nomes de classe simples e descritivo. Evite siglas e abreviaturas (a menos que a abreviatura é muito mais usado do que a forma longa). | ParseObject {
-Interfaces           | Nomes de interface devem ser capitalizados como nomes de classe. | Interface RasterDelegate; <br /> interface de Armazenamento;
-Methods | Os métodos devem ser verbos, em camelCase com a  primeira letra minúscula. | getMedicineSESCode();<br /> setMedicineSESCode();
-Variables | Exceto para as variáveis, todas as instâncias, classe e constantes de classe estão em camelCase com uma primeira letra minúscula. Os nomes das variáveis ​​não devem começar com sublinhado _ ou sinal de dólar $. O nome das variáveis ​​deve ser curto, mas significativo. Os nomes comuns para variáveis ​​temporárias são i, j, k, m, n para inteiros; c, d, e para caracteres. | int finalHeight; <br /> int i; <br /> CardListAdapterMedicine adapter; <br />List<Medicine> filterList;
-Constants | Os nomes de variáveis declaradas constantes de classe e de constantes ANSI devem ser todas as letras maiúsculas, com palavras separadas por sublinhados ("_"). | static final int static final int MIN_WIDTH = 4; <br /> static final int MAX_WIDTH = 999; <br /> static final int GET_THE_CPU = 1;
+Packages             | The prefix of a unique package's name is always written in ASCII lowercase letters and must be one of the names of upper level domain, actually with, edu, gov, mil, net, org, or one of the two-lettered English code to identify countries, as specified by ISO 3166 from 1981. | package com.gppmds.tra.temremdioa.controller; <br /> package com.gppmds.tra.temremdioa.model;
+Classes              | Classes' names must be substantives, in CamelCase with first letter in Uppercase. Try to keep your class's name simple and descriptive. Avoid initials and abbreviations(unless the abbreviation is more used than the longest form). | ParseObject {
+Interfaces           | Interface names must be in Capital Letters, like class names.| Interface RasterDelegate; <br /> interface de Armazenamento;
+Methods | Methods' names must be verbs, in CamelCase with first letter in lowercase. | getMedicineSESCode();<br /> setMedicineSESCode();
+Variables | Except for variables, every instance, class and class constants are in CamelCase with first letter in lowercase. The variable's name should not begin with underscore '_' or dollar sign '$'. The name of the variablesmust be short, but significative. The common names for temporary variables are: 'i', 'j', 'k', 'm' and 'n' for integers; 'c' and 'd' for characters.| int finalHeight; <br /> int i; <br /> CardListAdapterMedicine adapter; <br />List<Medicine> filterList;
+Constants | The name of the variables declared as class constants and ANSI constants should all be in uppercase, with words separated by underscores'_'.| static final int MIN_WIDTH = 4; <br /> static final int MAX_WIDTH = 999; <br /> static final int GET_THE_CPU = 1;
 
 <a name="head2"></a>
 ### 2. INDENTAÇÃO:

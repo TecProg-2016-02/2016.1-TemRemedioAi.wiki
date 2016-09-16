@@ -16,7 +16,7 @@ This document is a set of code conventions to be used in the Tem Remédio Aí pr
 2. [Indentation](#head2)<br />
 3. [File Organization](#head3)<br />
 3.1 [Java's Originated files](#head4)<br />
-3.1.1 [Starting Commentaries](#head5)<br /> 
+3.1.1 [Starting Commentaries](#head5)<br />
 3.1.2 [Packages and Imports](#head6)<br />
 4. [Commentaries](#head7)<br />
 4.1 [Commentaries Blocks](#head8)<br />
@@ -40,7 +40,7 @@ This document is a set of code conventions to be used in the Tem Remédio Aí pr
 6.8 [Switch Instructions](#head26)<br />
 6.9 [Try-catch Instructions](#head27)<br />
 7. [Blank Spaces](#head28)<br />
-7.1 [Blank Lines](#head29)<br /> 
+7.1 [Blank Lines](#head29)<br />
 7.2 [White Spaces](#head30)<br />
 
 <a name="head1"></a>
@@ -48,428 +48,430 @@ This document is a set of code conventions to be used in the Tem Remédio Aí pr
 ###### [Summary](#summary1)
 <p>Naming conventions make programs more comprehensible, making them easier to read. They may also give information about the identifying function, for example, when dealing with a constant, package ot class that may be useful for the code's comprehension.</p>
 
-TYPE IDENTIFICATION | NAMING RULES | EXAMPLES
-:--------------------: | :----------------------: | :--------:
-Packages             | The prefix of a unique package's name is always written in ASCII lowercase letters and must be one of the names of upper level domain, actually with, edu, gov, mil, net, org, or one of the two-lettered English code to identify countries, as specified by ISO 3166 from 1981. | package com.gppmds.tra.temremdioa.controller; <br /> package com.gppmds.tra.temremdioa.model;
-Classes              | Classes' names must be substantives, in CamelCase with first letter in Uppercase. Try to keep your class's name simple and descriptive. Avoid initials and abbreviations(unless the abbreviation is more used than the longest form). | ParseObject {
-Interfaces           | Interface names must be in Capital Letters, like class names.| Interface RasterDelegate; <br /> interface de Armazenamento;
-Methods | Methods' names must be verbs, in CamelCase with first letter in lowercase. | getMedicineSESCode();<br /> setMedicineSESCode();
-Variables | Except for variables, every instance, class and class constants are in CamelCase with first letter in lowercase. The variable's name should not begin with underscore '_' or dollar sign '$'. The name of the variablesmust be short, but significative. The common names for temporary variables are: 'i', 'j', 'k', 'm' and 'n' for integers; 'c' and 'd' for characters.| int finalHeight; <br /> int i; <br /> CardListAdapterMedicine adapter; <br />List<Medicine> filterList;
-Constants | The name of the variables declared as class constants and ANSI constants should all be in uppercase, with words separated by underscores'_'.| static final int MIN_WIDTH = 4; <br /> static final int MAX_WIDTH = 999; <br /> static final int GET_THE_CPU = 1;
+**1.1.** Classes and Interfaces <br /> <br />
+Classes' names must be substantives, in PascalCase with first letter in Uppercase. Try to keep your class's name simple and descriptive. Avoid initials and abbreviations(unless the abbreviation is more used than the longest form).
+
+```Java
+// good example
+public class SplashScreenActivity extends Activity {
+```
+```Java
+// bad examples
+public class splashScreenActivity extends Activity {
+public class splash_screen_activity extends Activity {
+public class SPLASH_SCREEN_AVTIVITY extends Activity {
+```
+
+**1.2.** Methods <br /> <br />
+Methods' names must be verbs, in CamelCase with first letter in lowercase.
+
+```Java
+// good example
+protected void onCreate(Bundle savedInstanceState) {
+```
+```Java
+// bad examples
+protected void OnCreate(Bundle savedInstanceState) {
+protected void on_create(Bundle savedInstanceState) {
+protected void ON_CREATE(Bundle savedInstanceState) {
+```
+
+**1.3.** Variables <br /> <br />
+Except for variables, every instance, class and class constants are in CamelCase with first letter in lowercase. The variable's name should not begin with underscore '_' or dollar sign '$'. The name of the variablesmust be short, but significative. The common names for temporary variables are: 'i', 'j', 'k', 'm' and 'n' for integers; 'c' and 'd' for characters.
+
+```Java
+// good example
+private EditText mEmailView;
+```
+```Java
+// bad examples
+private EditText _mEmailView;
+private EditText $mEmailView;
+private EditText mEmVi;
+private EditText e;
+```
+
+**1.4.** Constants <br /> <br />
+The name of the variables declared as class constants and ANSI constants should all be in uppercase, with words separated by underscores'_'.
+
+```Java
+// good example
+private static final int WAIT_TIME = 2000;
+```
+```Java
+// bad examples
+private static final int waitTime = 2000;
+private static final int wait_time = 2000;
+private static final int WAITTIME = 2000;
+```
+
+**1.5.** Acronyms <br /> <br />
+Acronyms treatment.
+
+```Java
+// good example
+public static List<UBS> dataUbs;
+```
+```Java
+// bad example
+public static List<UBS> dataUBS;
+```
+
 
 <a name="head2"></a>
-### 2. INDENTAÇÃO:
+### 2. FORMATTING:
 ###### [Summary](#summary2)
 
-* O recuo deve ter 4 espaços em branco ou um “tab” de 4 espaços;
-* Antes e depois de operadores matemáticos ( +, -, *, /, % ), lógicos ( &&, ||, ==, !=, <=, >=, >, < ) e atribuições ( = ) é obrigatório usar 1 espaço em branco;
-* Em operações de atribuição ++ e --, não é necessário um espaço em branco entre o atributo e o operador;
-* Antes e depois de “{ }” é obrigatório a adição de 1 espaço;
-* Após abrir “(“ e antes de fechar “)” não é necessário um espaço em branco;
-* Depois do nome de método, é obrigatório o uso de “( )” e não é necessária a separação entre o nome e o parêntese;
-* Após if, for, while é obrigatório a inclusão de 1 espaço em branco.
+**2.1.** Retreats must have 4 blank spaces, or a "tab" of 4 spaces;
+
+```Java
+// good example
+for (int i = 0; i < filterList.size(); i++) {
+    if(filterList.get(i).getUbsName().toUpperCase().contains(constraint)) {
+        filteredUBSs.add(filterList.get(i));
+```
+```Java
+// bad example
+for (int i = 0; i < filterList.size(); i++) {
+if(filterList.get(i).getUbsName().toUpperCase().contains(constraint)) {
+filteredUBSs.add(filterList.get(i));
+```
+
+**2.2.** Before and after mathematical operators ( +, -, *, /, % ), logical operators ( &&, ||, ==, !=, <=, >=, >, < ) and attributions ( = ) there must have 1 blank space;
+
+```Java
+// good example
+if (notificationList.size() >= 1) {
+```
+```Java
+// bad example
+if (notificationList.size()>=1) {
+```
+
+**2.3.** In attribution operators ++ and --, it's not necessary to use blank spaces between the attribute and the operator;
+
+```Java
+// good example
+i++
+```
+```Java
+// bad example
+i ++
+```
+
+**2.4.** Before and after "{}" it's mandatory to add 1 blank space;
+
+```Java
+// good example
+public String toString() { return getString(getTitleMedicineName()); }
+```
+```Java
+// bad example
+public String toString(){return getString(getTitleMedicineName());}
+```
+
+**2.5.** Before “(“ and “[“ or “]“ and “)” it's not necessary to add a blank space;
+
+```Java
+// good example
+public String getUserInform()
+```
+```Java
+// bad example
+public String getUserInform ()
+```
+
+**2.6.** The lines must have a maximum of 80 characters.
+
+```Java
+// good example
+builder.setMessage("User logged as " + currentUser.getUsername()
+                 + ", wishes to leave this account?");
+```
+```Java
+// bad example
+builder.setMessage("User logged as " + currentUser.getUsername() + ", wishes to leave this account?");
+```
+
+**2.7.** To separate logical group, use a single blank line.
+
+```Java
+// good example
+ViewPager mViewPager = (ViewPager) findViewById(R.id.container);
+mViewPager.setAdapter(tabAdapter);
+
+Toolbar toolbar = (Toolbar) findViewById(R.id.toolbar);
+setSupportActionBar(toolbar);
+```
+```Java
+// bad example
+ViewPager mViewPager = (ViewPager) findViewById(R.id.container);
+mViewPager.setAdapter(tabAdapter);
+Toolbar toolbar = (Toolbar) findViewById(R.id.toolbar);
+setSupportActionBar(toolbar);
+```
+
+**2.8.** The opening bracket must be in the same line of the function, in loops, conditional structure, classes and methods and the closing bracket must be in a line after the last line of code related to that structure.
+
+```Java
+// good example
+if (validateInform()) {
+```
+```Java
+// bad example
+if (validateInform())
+{
+```
 
 <a name="head3"></a>
-### 3. ORGANIZAÇÃO DOS ARQUIVOS:
+### 3. COMMENTARIES:
 ###### [Summary](#summary3)
+<p>Java Programs may have two types of commentaries: **implementation commentaries** and **documentation commentaries**. implementation commentaries are those delimited by /*...*/, and //. Documentation commentaries are delimited by /**...*/.</p>
+<p>Documentation commentaries may be extracted to HTML using the Javadoc tool</p> The implementation documentation are destined to comment the code or for commentaries about a particular implementation. Documentation commentaries are destined to describe the code's specification from a implementation free perspective to be read by the developers.</p>
+<p>The commentaries must contain only relevant information for the reading and comprehension of the program.</p>
+<p>Note: The frequency of the commentaries sometimes reflects the bad quality of the code. When you feel compelled to add a commentary, consider rewriting the code to make it clearer.</p>
 
-<p>Um arquivo consiste de seções que devem ser separados por linhas em branco e um comentário opcional que identifica cada seção.</p>
-<p>Arquivos de comprimento superior a 2000 linhas são complicados e devem ser evitados.</p>
+**3.1.** Header commentaries are used to provide file's desciptions. It's used at the beginning of each file.
 
-<a name="head4"></a>
-#### 3.1 Arquivos de origem Java:
-<p>Cada arquivo de origem Java contém uma única classe pública ou interface. Quando as classes privadas e interfaces estão associados a uma classe pública, você pode colocá-los no mesmo arquivo de origem como a classe pública. A classe pública deve ser a primeira classe ou interface no arquivo. Os arquivos de origem Java devem ter a seguinte ordenação:</p>
-
-* Começando comentários;
-* Pacote e declarações de importação;
-* Declarações de classe e de interface.
-
-<a name="head5"></a>
-#### 3.1.1 Começando Comentários:
-<p>Todos os arquivos de origem deve começar com um comentário c-style que lista o nome da classe, informações sobre a versão, a data eo aviso de direitos autorais:</p>
-
-**Exemplo:**
 ```Java
-/*
- * Classname
- * 
- * Version information
- *
- * Date
- * 
- * Copyright notice
+// good example
+/**
+ * Medicine.java to define Remedio
+ * Used to get data of medicine from Parse
+ */
+```
+```Java
+// bad example
+No description.
+```
+
+**3.2.** Short commentaries may appear in a single line, with the same retreat as that  of the following code and must be initialized with uppercase.
+
+```Java
+// good example
+// Do stuff with the user
+AlertDialog.Builder builder = new AlertDialog.Builder(this);
+```
+```Java
+// bad example
+    // do stuff with the user
+AlertDialog.Builder builder = new AlertDialog.Builder(this);
+```
+
+**3.3.** Commentaries that are too short may appear on the same line of the code they describe, but must be deslocated enough to separate it from the declarations and they are initialized with lowercase.
+
+```Java
+// good example
+startActivity(loginActivity);          // inicia a loginActivity
+```
+```Java
+// bad example
+startActivity(loginActivity);// inicia a loginActivity
+```
+
+**3.4.** It's neccesary a blank line after opening a commentary with 2 or more lines inside a /* _ */.
+
+```Java
+// good example
+/**
+ * Medicine.java to define Remedio
+ * Used to get data of medicine from Parse
+ */
+```
+```Java
+// bad example
+/** Medicine.java to define Remedio
+ * Used to get data of medicine from Parse
  */
 ```
 
-<a name="head6"></a>
-#### 3.1.2 Pacotes e Importação:
-<p>A primeira linha não-comentário da maioria dos arquivos de origem Java é uma declaração pacote. Depois disso, as declarações de importação podem seguir. Por exemplo:</p>
+**3.5.** Documentation commentaries describe Java classes, interfaces, constructors, methods and fields. Each doc commentary is defined within the commentary delimiters /**...*/, with a commentary per class, interface or member. This commentary has to appear immediately before the declaration.
 
-**Exemplo:**
 ```Java
-package com.gppmds.tra.temremdioa.model;
-
-import com.parse.ParseClassName;
-import com.parse.ParseObject;
-import com.parse.ParseQuery;
-```
-
-<a name="head7"></a>
-### 4. Comentários:
-###### [Summary](#summary4)
-<p>Programas em Java podem ter dois tipos de comentários: comentários de implementação e comentários de documentação. Os comentários de implementação são aqueles encontrados em C ++, que são delimitados por /*...*/, e //. Os comentários de documentação (conhecido como "comentários doc") são Java-somente, e são delimitadas por /**...*/. 
-<p>Comentários de documentação podem ser extraídos para arquivos HTML usando a ferramenta javadoc</p> Os comentários de implementação são destinadas para comentar a código ou para comentários sobre a implementação particular. Comentários de documentação são destinadas a descrever a especificação do código, de uma perspectiva livre de implementação. para ser lido por desenvolvedores que pode não necessariamente têm o código-fonte em mãos.</p>
-<p>Os comentários devem ser usados ​​para dar uma visão geral do código e fornecer informações adicionais que não está prontamente disponível no próprio código. Os comentários devem conter apenas informações que é relevante para a leitura e compreensão do programa. Por exemplo, informações sobre como o pacote correspondente é construída ou em qual diretório ele reside não deve ser incluído como um comentário.</p>
-<p>Nota: A frequência dos comentários às vezes reflete má qualidade do código. Quando você se sentir compelido a adicionar um comentário, considere reescrever o código para torná-lo mais claro.</p>
-
-* Comentários não devem ser colocados em grandes caixas desenhadas com asteriscos ou outros caracteres;
-* Comentários nunca deve incluir caracteres especiais, como de avanço e de retrocesso;
-
-<p>Os programas podem ter quatro estilos de comentários de implementação: bloco, de uma única linha, à direita, e de fim-de-linha.</p>
-
-<a name="head8"></a>
-#### 4.1 Bloco Comentários:
-<p>Comentários de bloco são usados para fornecer descrições de arquivos, métodos, estruturas de dados e algoritmos. Comentários de bloco pode ser utilizada no início de cada ficheiro e antes de cada método. Eles também podem ser utilizados em outros locais, tais como dentro de métodos. Comentários de bloco dentro de uma função ou método deve ser recuado para o mesmo nível que o código que descrevem.</p>
-
-* Um bloco de comentário deve ser precedida por uma linha em branco para separá-lo do resto do código.
-
-**Exemplo:**
-```Java
-// Medicine.java to define Remedio
-// Used to get data of medicine from Parse
-```
-
-<a name="head9"></a>
-#### 4.2 Comentários em linha única
-<p>Comentários curtos podem aparecer em uma única linha recuado ao nível do código que se segue. Se um comentário não pode ser escrito em uma única linha, ele deve seguir o bloco de comentário formato. Um comentário de uma única linha deve ser precedida por uma linha em branco. Aqui está um exemplo de um comentário de uma única linha no código Java:</p>
-
-**Exemplo:**
-```Java
-// Obtain the SupportMapFragment and get notified when the map is ready to be used
-MapFragment mapFragment = (MapFragment) getFragmentManager().findFragmentById(R.id.map);
-mapFragment.getMapAsync(this);
-```
-<a name="head10"></a>
-#### 4.3 Comentários finais:
-<p>Comentários muito curtos podem aparecer na mesma linha que o código que descrevem, mas deve ser deslocado longe o suficiente para separá-los a partir das declarações. Se mais de um breve comentário aparece em um pedaço de código, todos eles devem ser recuado para a mesma configuração. Aqui está um exemplo de um comentário à direita no código Java:</p>
-
-**Exemplo:**
-```Java
-if (a == 2) {
-    return TRUE;            // special case
-} else {
-    return isPrime(a);      // works only for odd 
-}
-```
-<a name="head11"></a>
-#### 4.4 Comentários no fim da linha:
-<p>O “//” delimitador de comentário pode comentar uma linha completa ou apenas uma linha parcial. Ele deve ser usado em várias linhas consecutivas para comentários de texto e ele pode ser utilizado em várias linhas consecutivas para comentar a secções de código. Exemplos:</p>
-
-**Exemplo:**
-```Java
-if (foo > 1) {
-
-    // Do a double-flip.
-    ...
-}
-else {
-    return false;          // Explain why here.
-}
-//if (bar > 1) {
-//
-//    // Do a triple-flip.
-//    ...
-//}
-//else {
-//    return false;
-//}
-```
-<a name="head12"></a>
-#### 4.5 Comentários de documentação:
-<p>Comentários de documentação descrevem classes Java, interfaces, construtores, métodos e campos. Cada comentário doc é definido dentro dos delimitadores de comentários /**...*/, com um comentário por classe, interface ou membro. Este comentário deve aparecer imediatamente antes da declaração:</p>
-
-**Exemplo:**
-```Java
+// good example
 /**
 * getMedicineSESCode get the medicine code in "Secretaria de Estado de Saúde"
 * @return string representing code of medicine
 */
 ```
-<p>Observe que as classes de nível superior e interfaces não são recuadas, enquanto os seus membros são. A primeira linha de comentário doc (/ **) para as classes e interfaces não é recuado; subsequentes doc linhas de comentário, cada um tem um espaço de recuo (para alinhar verticalmente os asteriscos). Membros, incluindo construtores, tem 4 espaços para a primeira linha de comentário doc e 5 lugares seguintes.</p>
-<p>Se você precisa dar informações sobre uma classe, interface, variável ou método que não é apropriado para a documentação, use um bloco de comentário implementação (ver seção 5.1) ou de linha única (ver seção 5.2) comentário imediatamente após a declaração. Por exemplo, detalhes sobre a implementação de uma classe deve ir em tal comentário em bloco aplicação com base na declaração de classe, não no comentário de classe doc.</p>
-<p>Comentários de documentação não deve ser posicionada dentro de um bloco método ou construtor definição, porque a documentação associados Java comenta com a primeira declaração após o comentário.</p>
+```Java
+// bad example
+No commentaries.
+```
 
-<a name="head13"></a>
-### 5. Declarações:
+**3.6.** Commentaries must be written in the language used to name variables, methods, etc.
+
+```Java
+// good example
+// Reset errors.
+mNameView.setError(null);
+```
+```Java
+// bad example
+// Reseta erros.
+mNameView.setError(null);
+```
+
+**3.7.** Commentaries with a single line have to use // and with more than one line have to use /*...*/.
+
+```Java
+// good example
+// Store values at the time of the login attempt.
+```
+```Java
+// bad example
+// getMedicineDescription to get the nome of the medicine from database
+// @return string representing the name of the medicine
+```
+
+<a name="head4"></a>
+### 4. DECLARATIONS:
+###### [Summary](#summary4)
+
+**4.1.** One declaration per line is recommended. Do not put different types in the same line.
+
+```Java
+// good example
+CardListAdapterMedicine adapter;
+List<Medicine> filterList;
+```
+```Java
+// bad example
+CardListAdapterMedicine adapter; List<Medicine> filterList, testList;
+```
+
+**4.2.** Initialize local variables where they are declared whenever possible.
+
+```Java
+// good example
+private UserLoginTask mAuthTask = null;
+```
+```Java
+// bad example
+private UserLoginTask mAuthTask;
+```
+
+<a name="head5"></a>
+### 5. INSTRUCTIONS:
 ###### [Summary](#summary5)
 
-<a name="head14"></a>
-#### 5.1 Número por linha:
-<p>Uma declaração por linha é recomendado, uma vez que incentiva a comentar. Não coloque tipos diferentes na mesma linha.</p>
+**5.1.** Each line must contain one dispatch at maximum.
 
-<a name="head15"></a>
-#### 5.2 Inicialização:
-<p>Tente inicializar variáveis locais onde eles são declarados. A única razão para não inicializar uma variável onde é declarada é se o valor inicial depende de alguma computação ocorrendo em primeiro lugar.</p>
-
-**Exemplo:**
 ```Java
-int finalHeight = expandLayout.getHeight();
-int value = (Integer) valueAnimator.getAnimatedValue();
-
-int finalHeight, value;    // EVITE 
-````
-
-<a name="head16"></a>
-#### 5.3 Colocação:
-<p>Coloque declarações apenas no início de blocos. (Um bloco é qualquer código entre chaves "{" e "}".) Não espere para declarar variáveis até a sua primeira utilização; pode confundir o programador incautos e dificultar a portabilidade de código dentro do escopo.</p>
-
-**Exemplo:**
+// good example
+AlertDialog dialog = builder.create();
+dialog.show();
+```
 ```Java
-if(constraint != null && constraint.length() > 0) {
-   constraint = constraint.toString().toUpperCase();
-   List<Medicine> filteredMedicines = new ArrayList<>();
+// bad example
+AlertDialog dialog = builder.create(); dialog.show();
+```
 
-   for (int i=0;i<filterList.size();i++) {
-       if(filterList.get(i).getMedicineDescription().toUpperCase().contains(constraint)) {
-           filteredMedicines.add(filterList.get(i));
-       }
-   }
-   results.count = filteredMedicines.size();
-   results.values = filteredMedicines;
-} else {
-   results.count = filterList.size();
-   results.values = filterList;
+**5.2.** The return instruction with a value must not use parenthesis, unless they make the return value more evident somehow.
+
+```Java
+// good example
+return true;
+```
+```Java
+// bad example
+return (true);
+```
+
+**5.3.** The if-else, do-while and try-catch instructions must follow the following formatations:
+
+```Java
+// good example
+instruction (condition) {
+    ...
+} next instruction relative to the flow {
+   ...
 }
-````
-<a name="head17"></a>
-#### 5.4 Classe e Interface de declarações:
-<p>Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:</p>
-
-* Não há espaço entre um nome do método e o parêntese "(" começando sua lista de parâmetros;
-* Os métodos são separados por uma linha em branco;
-* Abrir chave "{" aparece no final da mesma linha que o comando de declaração;
-* Chave de fechamento "}" inicia uma linha por si só recuado para coincidir com a sua declaração de abertura correspondente, exceto quando é uma declaração nula a "}" deve aparecer imediatamente após o "{".
-
-**Exemplo:**
+```
 ```Java
-public class AboutActivity extends AppCompatActivity {
-
-   @Override
-   protected void onCreate(Bundle savedInstanceState) {
-       super.onCreate(savedInstanceState);
-       setContentView(R.layout.activity_about);
-   }
+// bad example
+instruction (condition) {
+    ...
 }
-````
+next instruction relative to the flow {
+   ...
+}
+```
 
-<a name="head18"></a>
-### 6. Instruções:
+**5.4.** The switch instruction must have the following style:
+
+```Java
+// good example
+switch (item.getItemId()) {
+    case R.id.action_about:
+        Intent aboutActivity = new Intent(this, AboutActivity.class);
+        startActivity(aboutActivity);
+        break;
+    default:
+        /* Nothing to do */
+        break;
+}
+```
+```Java
+// bad example
+switch (item.getItemId()) {
+case R.id.action_about:
+    Intent aboutActivity = new Intent(this, AboutActivity.class);
+    startActivity(aboutActivity);
+    break;
+default:
+    /* Nothing to do */
+    break;
+}
+```
+
+<a name="head6"></a>
+### 6. GOOD MANNERS:
 ###### [Summary](#summary6)
 
-<a name="head19"></a>
-#### 6.1 Demonstrações Simples:
-<p>Cada linha deve conter no máximo um comunicado.</p>
+**6.1.** Numbers or strings can not be used to indicate discreet values.
 
-**Exemplo:**
 ```Java
-argv ++;             // correto
-argc--;              // correto
-argv ++; argc--;     // EVITAR!
-````
-
-<a name="head20"></a>
-#### 6.2 Instruções Compostas:
-* Instruções compostas são declarações que contêm listas de instruções entre chaves "{ }";
-* As demonstrações fechados deve ser recuado um nível mais do que a instrução composta;
-* A chave de abertura deve estar na extremidade da linha que começa a instrução composto; a chave de fechamento deve começar uma linha e ser recuado para o início da instrução composta;
-* As chaves são usadas em torno de todas as declarações, até mesmo declarações individuais, quando eles fazem parte de uma estrutura de controle, como uma instrução “if-else” ou “for”. 
-
-<a name="head21"></a>
-#### 6.3 Return:
-<p>A instrução de return com um valor não deve usar parênteses, a menos que eles fazem o valor de retorno mais evidente de alguma forma.</p>
-
-**Exemplo:**
-```Java
-return null;
-return filter;
-return super.onOptionsItemSelected(item);
-````
-
-<a name="head22"></a>
-#### 6.4 If, if-else, if else-if else:
-<p>As instruções if-else devem ter as seguintes formas:</p>
-
-**Exemplo:**
-```Java
-if (condition) {
-    statements;
-}
-
-if (condition) {
-    statements;
-} else {
-    statements;
-}
-
-if (condition) {
-    statements;
-} else if (condition) {
-    statements;
-} else {
-    statements;
-}
-
-if (condition)    // EVITE OMITIR AS CHAVES { }
-    statement;
-````
-
-**Exemplo:**
-```Java
-if (expandLayout.getVisibility() == View.GONE) {
-   Log.i("LOG", "Expand Click");
-   expand();
-} else {
-   Log.i("LOG", "Collapse Click");
-   collapse();
-}
-````
-* Comportamento default (nothing to do):
-
-**Exemplo:**
-```Java
-if(filter == null) {
-   filter = new FilterSearchMedicine(filterDataMedicine, this );
-} else {
-   // Nothing to do
-}
-````
-<a name="head23"></a>
-#### 6.5 Instruções for:
-<p> A instrução for deve ter a seguinte forma:</p>
-
-**Exemplo:**
-```Java
-for(int i = 0; i < attentionLevelFilters.length; i++) {
-   Log.i("CLAUS WHERE", "Nível de atenção da UBS " + i + ": " + attentionLevelFilters[i]);
-}
-````
-<a name="head24"></a>
-#### 6.6. Instruções while:
-<p>A instrução while deve ter a seguinte forma:</p>
-
-**Exemplo:**
-```Java
-while (condition) {
-    statements;
-}
-````
-<a name="head25"></a>
-#### 6.7. Instruções de-while:
-<p>A instrução do-while deve ter a seguinte forma:</p>
-
-**Exemplo:**
-```Java
-do {
-    statements;
-} while (condition);
-````
-
-<a name="head26"></a>
-#### 6.8. Instruções switch:
-<p>A instrução switch deve ter a seguinte forma:</p>
-
-**Exemplo:**
-```Java
-switch (position) {
-   case 0:
-       return "Remédio";
-   case 1:
-       return "UBS";
-}
-````
-* Comportamento default (nothing to do):
-
-**Exemplo:**
-```Java
+// good example
 switch (item.getItemId()) {
-   case R.id.action_settings:
-       Toast.makeText(this, R.string.action_settings, Toast.LENGTH_LONG).show();
-       break;
-   case R.id.action_about:
-       Intent aboutActivity = new Intent(this, AboutActivity.class);
-       startActivity(aboutActivity);
-   default:
-       // Nothing to do 
-       break;
+    case R.id.action_about:
+        Intent aboutActivity = new Intent(this, AboutActivity.class);
+        startActivity(aboutActivity);
+        break;
+    default:
+        /* Nothing to do */
+        break;
 }
-````
-<a name="head27"></a>
-#### 6.9. Instruções try-catch:
-<p>A instrução try-catch deve ter a seguinte forma:</p>
-
-**Exemplo:**
+```
 ```Java
-try {
-   medicines = queryMedicine.find();
-   adapter = new CardListAdapterMedicine(MedicineFragment.this.getContext(), medicines);
-       recyclerView.setAdapter( adapter );
-} catch (ParseException e) {
-   e.printStackTrace();
+// bad example
+switch (item.getItemId()) {
+    case 1:
+        Intent aboutActivity = new Intent(this, AboutActivity.class);
+        startActivity(aboutActivity);
+        break;
+    default:
+        /* Nothing to do */
+        break;
 }
-````
-<p>A instrução try-catch pode também ser seguido por, finally, que executa independentemente de haver ou não o bloco try foi concluída com êxito.</p>
+```
 
-**Exemplo:**
+**6.2.** Use constants instead of fixed numbers and strings on the code.
+
 ```Java
-try {
-    statements;
-} catch (ExceptionClass e) {
-    statements;
-} finally {
-    statements;
-}
-````
-<a name="head28"></a>
-### 7. Espaços em branco:
+// good example
+private static final int LATITUDE_ZOOM = 13;
+mMap.moveCamera(CameraUpdateFactory.newLatLngZoom(latLngValues, LATITUDE_ZOOM));
+```
+```Java
+// bad example
+mMap.moveCamera(CameraUpdateFactory.newLatLngZoom(latLngValues, 13));
+```
+
+<a name="head7"></a>
+### 7. EXCEPTIONS:
 ###### [Summary](#summary7)
 
-<a name="head29"></a>
-#### 7.1 Linhas em branco:
-<p>As linhas em branco melhoram a legibilidade desencadeando seções de código que são logicamente relacionados.
-Duas linhas em branco devem sempre ser utilizadas nas seguintes circunstâncias:</p>
+**7.1.** Exceptions should not be ignored.
 
-* Entre seções de um arquivo de origem
-* Entre as definições de classe e de interface
-
-<p>Uma linha em branco deve sempre ser utilizada nas seguintes circunstâncias:</p>
-
-* Entre os métodos
-* Entre as variáveis locais em um método e em sua primeira declaração
-* Antes de um bloco ou de linha única de comentário
-* Entre seções lógicas dentro de um método para melhorar a legibilidade
-
-<a name="head30"></a>
-#### 7.2 Espaços em Branco:
-<p>Os espaços em branco deve ser usado nos seguintes casos:</p>
-
-* Uma palavra-chave, seguido por um parêntesis devem ser separados por um espaço.
-
-**Exemplo:**
-```Java
-for (int i = 0; i < filterList.size(); i++) {
-...   
-}
-````
-
-* Um espaço em branco deve aparecer após vírgulas na lista de argumentos.
-* Todos os operadores binários, exceto “.” devem ser separadas dos seus operandos por espaços. Os espaços em branco nunca devem separar operadores, incremento ("++") e decremento ("--") de seus operandos. Exemplo:
-
-**Exemplo:**
-```Java
-a += c + d;
-a = (a + b) / (c * d);
-    
- while (d++ = s++) {
-       n++;
- }
-```` 
+**7.2.** Generic exception should not be catched.

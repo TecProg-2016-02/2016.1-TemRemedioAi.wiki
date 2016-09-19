@@ -13,35 +13,12 @@ This document is a set of code conventions to be used in the Tem Remédio Aí pr
 
 ### Summary
 1. [Naming Conventions](#head1)<br />
-2. [Indentation](#head2)<br />
-3. [File Organization](#head3)<br />
-3.1 [Java's Originated files](#head4)<br />
-3.1.1 [Starting Commentaries](#head5)<br />
-3.1.2 [Packages and Imports](#head6)<br />
-4. [Commentaries](#head7)<br />
-4.1 [Commentaries Blocks](#head8)<br />
-4.2 [Commentaries in Single Line](#head9)<br />
-4.3 [Final Commentaries](#head10)<br />
-4.4 [End of Line Commentaries](#head11)<br />
-4.5 [Documentation Commentaries](#head12)<br />
-5. [Declarations](#head13)<br />
-5.1 [Numeber per line](#head14)<br />
-5.2 [Initializations](#head15)<br />
-5.3 [Colocation](#head16)<br />
-5.4 [Class and Interface Declaration](#head17)<br />
-6. [Instructions](#head18)<br />
-6.1 [Simple Demonstrations](#head19)<br />
-6.2 [Composite Instructions](#head20)<br />
-6.3 [Return](#head21)<br />
-6.4 [If, if-else, if else-if else](#head22)<br />
-6.5 [For Instructions](#head23)<br />
-6.6 [While Instructions](#head24)<br />
-6.7 [Do-While Instructions](#head25)<br />
-6.8 [Switch Instructions](#head26)<br />
-6.9 [Try-catch Instructions](#head27)<br />
-7. [Blank Spaces](#head28)<br />
-7.1 [Blank Lines](#head29)<br />
-7.2 [White Spaces](#head30)<br />
+2. [Formatting](#head2)<br />
+3. [Commentaries](#head3)<br />
+4. [Declarations](#head4)<br />
+5. [Declarations](#head5)<br />
+6. [Good Manners](#head6)<br />
+7. [Exceptions](#head7)<br />
 
 <a name="head1"></a>
 ### 1. NAMING CONVENTIONS:
